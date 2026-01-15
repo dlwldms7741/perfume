@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location | BOUTIQUE</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Noto+Sans+KR:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary-gold: #b28e44; --beige-bg: #f5f2ed; --deep-brown: #3d3428; }
+        body { font-family: 'Noto Sans KR', sans-serif; background-color: var(--beige-bg); color: var(--deep-brown); }
+        .nav-link { color: var(--deep-brown) !important; margin: 0 15px; }
+        .location-header { padding: 100px 0 50px; text-align: center; }
+        .location-header h1 { font-family: 'Playfair Display', serif; font-size: 3rem; }
+        .map-container { 
+            width: 100%; height: 500px; background-color: #e9e4db;
+            display: flex; align-items: center; justify-content: center;
+            border: 1px solid rgba(178, 142, 68, 0.3);
+            margin-bottom: 50px;
+        }
+        .info-card { background: white; padding: 40px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .btn-gold { background-color: var(--primary-gold); color: white; border-radius: 0; padding: 10px 25px; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top bg-white border-bottom">
+        <div class="container">
+            <a class="navbar-brand fs-3" href="/">BOUTIQUE</a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="/">홈으로 돌아가기</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header class="location-header">
+            <h1>Our Boutique</h1>
+            <p class="text-muted">당신을 기다리는 향기로운 공간</p>
+        </header>
+
+        <div class="row mb-5">
+            <div class="col-12">
+                <div class="map-container">
+                    <div class="text-center">
+                        <p class="mb-2">📍 서울특별시 강남구 향기대로 77</p>
+                        <p class="small text-secondary">[실제 지도 API가 삽입될 영역입니다]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4 mb-5">
+            <div class="col-md-6">
+                <div class="info-card h-100">
+                    <h4 class="fw-bold mb-4" style="color: var(--primary-gold);">Directions</h4>
+                    <p><strong>지하철 이용 시</strong><br>압구정로데오역 3번 출구에서 도보 5분</p>
+                    <p><strong>버스 이용 시</strong><br>청담초등학교 앞 정류장 하차 (143, 240, 4419번)</p>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="info-card h-100">
+                    <h4 class="fw-bold mb-4" style="color: var(--primary-gold);">Service</h4>
+                    <p><strong>주차 안내</strong><br>건물 뒤편 전용 주차장 이용 가능 (발렛 서비스 제공)</p>
+                    <p><strong>예약 문의</strong><br>방문 전 시향 예약을 하시면 프라이빗 룸을 이용하실 수 있습니다.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="py-5 text-center border-top">
+        <p class="small text-muted">&copy; 2026 Premium Scent Boutique. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
